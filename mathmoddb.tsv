@@ -1,0 +1,7 @@
+#metadataBlock	name	dataverseAlias	displayName	blockURI
+	mathmoddb		Mathematical Models	https://portal.mardi4nfdi.de/wiki/MathModDB
+#datasetField	name	title	description	watermark	fieldType	displayOrder	displayFormat	advancedSearchField	allowControlledVocabulary	allowmultiples	facetable	displayoncreate	required	parent	metadatablock_id	termURI
+	modelUsage	Model Usage	A mathematical model from MathModDB used in this dataset, optionally with the computational task it was used for.		none	0		FALSE	FALSE	TRUE	FALSE	TRUE	FALSE		mathmoddb	
+	modelUsageModel	Model	The MathModDB model (MaRDI item URI).	Search MathModDB models…	text	1	#VALUE	TRUE	FALSE	FALSE	TRUE	TRUE	FALSE	modelUsage	mathmoddb	
+	modelUsageTask	Task	The MathModDB computational task the model was used for (MaRDI item URI). Optional.	Search tasks of this model…	text	2	(task: #VALUE)	TRUE	FALSE	FALSE	TRUE	TRUE	FALSE	modelUsage	mathmoddb	
+#controlledVocabulary	DatasetField	Value	identifier	displayOrder
